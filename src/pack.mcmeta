@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 110,
+    "description": "EnchantsPlus中文汉化包 26.X",
+    "supported_formats": [29, 64],
+    "min_format": 29,
+    "max_format": 888
+  }
+}
