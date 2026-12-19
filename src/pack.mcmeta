@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "pack_format": 29,
+    "description": "EnchantsPlus-CNPackage",
+    "supported_formats": [29, 64],
+    "min_format": 29,
+    "max_format": 98
+  }
+}
